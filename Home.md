@@ -1,0 +1,10 @@
+# Zenhubテストプロジェクト
+## 概要
+* Zenhubの勉強がてら日々のタスクを可視化する
+
+## 参考URL
+* https://qiita.com/wMETAw/items/25972e4708311ed4f779
+* [ZenHubで始めるスクラム開発](https://qiita.com/keitakn/items/43a4e8b8e4524c75849f#start-and-due-date)
+
+
+
