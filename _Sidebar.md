@@ -5,4 +5,5 @@
 
 ## 振り返り
 [[Sprint1振り返り|Sprit1振り返り]]
+[[ZenHubとGitHub料金比較|ZenHubとGitHub料金比較]]
 
