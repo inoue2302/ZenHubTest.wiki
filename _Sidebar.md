@@ -2,8 +2,9 @@
 * スクラム開発について
 * 振り返りについて
 * 見積もりについて
+* [[ZenHubとGitHub料金比較|ZenHubとGitHub料金比較]]
 
 ## 振り返り
-[[Sprint1振り返り|Sprit1振り返り]]
-[[ZenHubとGitHub料金比較|ZenHubとGitHub料金比較]]
+* [[Sprint1振り返り|Sprit1振り返り]]
+
 
