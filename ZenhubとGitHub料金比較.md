@@ -18,12 +18,20 @@
 * チームを初回３名と仮定した時Bitbucket利用料金は$6
 * 月額合計は$10(JIRA利用料) + $10(Confluence利用料) + $6(Bitbucket利用料) = **$26(約2,883円)**
 
-## 用語説明
+# 用語説明
 * GitHub(コード管理するためのウェブサービス)
 * ZenHub(Github開発をスクラムで管理する為の拡張ツール)
 * JIRA(Atlassian製のスクラム用プロジェクト管理ツール)
 * Bitbucket(コード管理するためのクラウドサービス、JIRAと連携可能)
 * Confluence(ドキュメント管理するためのクラウドサービス、JIRAと連携可能)
+
+# 参考URL
+* [GitHub料金表](https://github.com/pricing)
+* [ZenHub料金表](https://www.zenhub.com/pricing)
+* [JIRA料金表](https://ja.atlassian.com/software/jira/pricing?tab=cloud)
+* [Confluence料金表](https://ja.atlassian.com/software/confluence/pricing)
+* [Bitbucket料金表](https://ja.atlassian.com/software/bitbucket/pricing?tab=cloud)
+
 
 
 
