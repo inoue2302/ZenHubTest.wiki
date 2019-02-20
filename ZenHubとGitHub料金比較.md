@@ -1,4 +1,4 @@
-# Zenhub利用時
+# ZenHub利用時
 * GitHubアカウント作成料金 => $9/ユーザーもしくは最初の5ユーザー$25
 * ZenHub利用料金 => $5/ユーザー(14日FreeTrial)
 
